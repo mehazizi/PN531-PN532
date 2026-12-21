@@ -1,4 +1,4 @@
-# PN531-PN532
+# PN531-PN532 Mifare 1K in Windows10
 PN531 In Windows
 <br><br><br><br>
 <img width="849" height="743" alt="Form1" src="https://github.com/user-attachments/assets/541b004b-4345-432b-b65a-4cb2f3334903" />
